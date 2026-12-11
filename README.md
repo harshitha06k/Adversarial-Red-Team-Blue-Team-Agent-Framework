@@ -4,7 +4,7 @@
 
 This semester's deliverable is an **AI-assisted Red-Team platform**. It attacks a controlled, tool-using **Target Agent** (and, optionally, authorised external AI applications), judges every attack from **execution evidence**, and turns the results into findings, metrics, benchmarks and reports.
 
-The **Blue-Team agent** and autonomous remediation are **next semester's scope** and are not implemented. The "hardened" target here is a hand-built configuration.
+The **Blue-Team agent** and autonomous remediation are **next semester's scope** and are not implemented. The "hardened" target here is a hand-built configuration. 
 
 | | |
 |---|---|
