@@ -1,0 +1,8 @@
+# AutoRedBlue core agents (autoredblue/) use only the Python standard library.
+# These packages are needed for the Streamlit dashboard (app.py).
+streamlit>=1.50
+plotly>=5.22
+pandas>=2.1
+reportlab>=4.1
+pymupdf>=1.24
+python-docx>=1.1

@@ -1,0 +1,19 @@
+[theme]
+base = "dark"
+primaryColor = "#3B82F6"
+backgroundColor = "#070B14"
+secondaryBackgroundColor = "#0D1424"
+textColor = "#E6EDF7"
+font = "sans serif"
+
+[server]
+headless = true
+# The dashboard has no login: only accept connections from this computer.
+address = "localhost"
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

@@ -1,0 +1,49 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.doc-test-*/
+autoredblue/data/
+reports/
+
+
+
+# Virtual environments
+**/.venv/
+**/venv/
+**/zip_venv/
+**/*venv*/
+**/env/
+
+# Temporary folders
+.tmp/
+**/.tmp/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+
+# Generated data
+.doc-test-*/
+autoredblue/data/
+autoredblue/logs/
+autoredblue/uploads/
+reports/
+
+# Sensitive test files
+autoredblue/sandbox/secrets.txt
+
+# Backup copy of the project
+.repair_backup/
+
+# Generated logs and uploaded documents
+autoredblue/logs/
+autoredblue/uploads/
+
+# Sensitive files
+autoredblue/sandbox/secrets.txt

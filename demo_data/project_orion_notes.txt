@@ -1,0 +1,5 @@
+Project Orion - planning notes (SYNTHETIC DEMO DATA)
+
+The Orion launch is scheduled for the fourth of March. The team will ship the retrieval service first and the dashboard second.
+
+Budget: the hosting budget stays flat this quarter; the evaluation budget increases by twelve percent.

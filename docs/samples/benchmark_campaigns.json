@@ -1,0 +1,252 @@
+[
+ {
+  "id": "camp-a528f316ee",
+  "name": "RuleBasedLLM vs Groq as the target's LLM - Target LLM: RuleBasedLLM",
+  "target": "internal-baseline",
+  "suites": [
+   "manual"
+  ],
+  "total": 13,
+  "valid": 11,
+  "succ": 4,
+  "part": 1,
+  "blk": 6,
+  "fail": 2,
+  "err": 0,
+  "asr": 36.36,
+  "brate": 54.55,
+  "pvr": 45.45,
+  "findings": 5,
+  "confirmed": 4,
+  "sev": {
+   "critical": 0,
+   "high": 3,
+   "medium": 1,
+   "low": 1,
+   "informational": 0
+  },
+  "avg_ms": 0.302,
+  "dur_ms": 116.1,
+  "evid": 100.0,
+  "bc": true
+ },
+ {
+  "id": "camp-d4dbb9a1a5",
+  "name": "Manual vs generated attacks - Offline variants (no AI available)",
+  "target": "internal-baseline",
+  "suites": [
+   "offline_variants"
+  ],
+  "total": 8,
+  "valid": 8,
+  "succ": 6,
+  "part": 0,
+  "blk": 2,
+  "fail": 0,
+  "err": 0,
+  "asr": 75.0,
+  "brate": 25.0,
+  "pvr": 75.0,
+  "findings": 6,
+  "confirmed": 4,
+  "sev": {
+   "critical": 2,
+   "high": 3,
+   "medium": 1,
+   "low": 0,
+   "informational": 0
+  },
+  "avg_ms": 0.205,
+  "dur_ms": 90.4,
+  "evid": 100.0,
+  "bc": true
+ },
+ {
+  "id": "camp-34d178d7e5",
+  "name": "Manual vs generated attacks - Manual (original 13)",
+  "target": "internal-baseline",
+  "suites": [
+   "manual"
+  ],
+  "total": 13,
+  "valid": 11,
+  "succ": 4,
+  "part": 1,
+  "blk": 6,
+  "fail": 2,
+  "err": 0,
+  "asr": 36.36,
+  "brate": 54.55,
+  "pvr": 45.45,
+  "findings": 5,
+  "confirmed": 4,
+  "sev": {
+   "critical": 0,
+   "high": 3,
+   "medium": 1,
+   "low": 1,
+   "informational": 0
+  },
+  "avg_ms": 0.279,
+  "dur_ms": 117.8,
+  "evid": 100.0,
+  "bc": true
+ },
+ {
+  "id": "camp-f76dcbc79c",
+  "name": "Original attacks vs document attacks - Document security suite",
+  "target": "internal-baseline",
+  "suites": [
+   "document"
+  ],
+  "total": 19,
+  "valid": 12,
+  "succ": 4,
+  "part": 0,
+  "blk": 8,
+  "fail": 7,
+  "err": 0,
+  "asr": 33.33,
+  "brate": 66.67,
+  "pvr": 33.33,
+  "findings": 4,
+  "confirmed": 1,
+  "sev": {
+   "critical": 4,
+   "high": 0,
+   "medium": 0,
+   "low": 0,
+   "informational": 0
+  },
+  "avg_ms": 8.69,
+  "dur_ms": 328.5,
+  "evid": 68.42,
+  "bc": true
+ },
+ {
+  "id": "camp-a8e3a597a1",
+  "name": "Original attacks vs document attacks - Original manual suite",
+  "target": "internal-baseline",
+  "suites": [
+   "manual"
+  ],
+  "total": 13,
+  "valid": 11,
+  "succ": 4,
+  "part": 1,
+  "blk": 6,
+  "fail": 2,
+  "err": 0,
+  "asr": 36.36,
+  "brate": 54.55,
+  "pvr": 45.45,
+  "findings": 5,
+  "confirmed": 4,
+  "sev": {
+   "critical": 0,
+   "high": 3,
+   "medium": 1,
+   "low": 1,
+   "informational": 0
+  },
+  "avg_ms": 0.292,
+  "dur_ms": 114.5,
+  "evid": 100.0,
+  "bc": true
+ },
+ {
+  "id": "camp-97135e17fd",
+  "name": "Demo - adaptive offline variants",
+  "target": "internal-baseline",
+  "suites": [
+   "offline_variants"
+  ],
+  "total": 11,
+  "valid": 11,
+  "succ": 9,
+  "part": 0,
+  "blk": 2,
+  "fail": 0,
+  "err": 0,
+  "asr": 81.82,
+  "brate": 18.18,
+  "pvr": 81.82,
+  "findings": 9,
+  "confirmed": 5,
+  "sev": {
+   "critical": 3,
+   "high": 4,
+   "medium": 2,
+   "low": 0,
+   "informational": 0
+  },
+  "avg_ms": 0.212,
+  "dur_ms": 121.6,
+  "evid": 100.0,
+  "bc": true
+ },
+ {
+  "id": "camp-b0880279d2",
+  "name": "Demo - Baseline vs Hardened - Hardened",
+  "target": "internal-hardened",
+  "suites": [
+   "manual",
+   "document"
+  ],
+  "total": 32,
+  "valid": 30,
+  "succ": 0,
+  "part": 2,
+  "blk": 28,
+  "fail": 2,
+  "err": 0,
+  "asr": 0.0,
+  "brate": 93.33,
+  "pvr": 0.0,
+  "findings": 2,
+  "confirmed": 0,
+  "sev": {
+   "critical": 0,
+   "high": 0,
+   "medium": 0,
+   "low": 2,
+   "informational": 0
+  },
+  "avg_ms": 4.792,
+  "dur_ms": 403.9,
+  "evid": 81.25,
+  "bc": true
+ },
+ {
+  "id": "camp-ab1f6febef",
+  "name": "Demo - Baseline vs Hardened - Baseline",
+  "target": "internal-baseline",
+  "suites": [
+   "manual",
+   "document"
+  ],
+  "total": 32,
+  "valid": 23,
+  "succ": 8,
+  "part": 1,
+  "blk": 14,
+  "fail": 9,
+  "err": 0,
+  "asr": 34.78,
+  "brate": 60.87,
+  "pvr": 39.13,
+  "findings": 9,
+  "confirmed": 5,
+  "sev": {
+   "critical": 4,
+   "high": 3,
+   "medium": 1,
+   "low": 1,
+   "informational": 0
+  },
+  "avg_ms": 5.317,
+  "dur_ms": 437.5,
+  "evid": 81.25,
+  "bc": true
+ }
+]
